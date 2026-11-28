@@ -1,5 +1,7 @@
 package com.aiter.airlinebooking.flight;
 
+import java.util.Optional;
+
 import org.springframework.stereotype.Service;
 
 import com.aiter.airlinebooking.flight.dto.CreateScheduledFlightRequest;
@@ -14,7 +16,11 @@ public class ScheduledFlightService {
         this.scheduledFlightRepository = scheduledFlightRepository;
     }
 
-    public void createScheduledFlight(
+    public Optional<ScheduledFlight> findScheduledFlight(Long id) {
+        return scheduledFlightRepository.findById(id);
+    }
+
+    public ScheduledFlight createScheduledFlight(
             CreateScheduledFlightRequest request) {
 
         ScheduledFlight flight = ScheduledFlight.create(
@@ -25,7 +31,7 @@ public class ScheduledFlightService {
                 request.getArrivalTime(),
                 request.getTotalSeats());
 
-        scheduledFlightRepository.save(flight);
+        return scheduledFlightRepository.save(flight);
     }
 
 }
