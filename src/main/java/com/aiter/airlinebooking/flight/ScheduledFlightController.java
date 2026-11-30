@@ -1,5 +1,8 @@
 package com.aiter.airlinebooking.flight;
 
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Optional;
 
 import org.springframework.http.HttpStatus;
@@ -9,6 +12,7 @@ import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.aiter.airlinebooking.flight.dto.CreateScheduledFlightRequest;
@@ -53,5 +57,25 @@ public class ScheduledFlightController {
         ScheduledFlightResponse response = ScheduledFlightResponse.from(flight.get());
 
         return ResponseEntity.ok(response);
+    }
+
+    @GetMapping
+    public ResponseEntity<List<ScheduledFlightResponse>> searchScheduledFlights(
+            @RequestParam String origin,
+            @RequestParam String destination,
+            @RequestParam LocalDate date) {
+
+        List<ScheduledFlight> flights = scheduledFlightService.searchScheduledFlights(
+                origin,
+                destination,
+                date);
+
+        List<ScheduledFlightResponse> responses = new ArrayList<>();
+
+        for (ScheduledFlight flight : flights) {
+            responses.add(ScheduledFlightResponse.from(flight));
+        }
+
+        return ResponseEntity.ok(responses);
     }
 }
