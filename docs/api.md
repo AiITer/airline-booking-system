@@ -25,3 +25,4 @@ Searches scheduled flights by origin, destination, and departure date.
 
 - `200 OK` — returns matching flights
 - An empty array `[]` means no matching flights were found
+- The `date` query parameter uses ISO format: `YYYY-MM-DD`.
