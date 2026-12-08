@@ -140,7 +140,7 @@ http://localhost:8080/v3/api-docs
 ## Development Direction
 
 This project is designed as a backend systems learning project rather than a collection of isolated CRUD endpoints.
-
+Current development status: scheduled flight creation, retrieval, and route/date search are complete. The next domain milestone is seat inventory and reservation.
 The system will evolve from basic request handling and persistence toward problems such as:
 
 ```text
