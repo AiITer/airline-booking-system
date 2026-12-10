@@ -10,3 +10,13 @@
 - Matching scheduled flights are returned.
 - Each result includes basic flight information and seat availability.
 - If no flights match the search criteria, an empty result list is returned.
+
+## View Flight Details
+
+**As a traveler, I want to view the details of a specific scheduled flight, so that I can evaluate whether it fits my travel plans.**
+
+### Acceptance Criteria
+
+- A scheduled flight can be retrieved by its ID.
+- The response includes its route, departure and arrival times, and seat availability.
+- If the flight does not exist, the API returns `404 Not Found`.
