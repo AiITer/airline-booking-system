@@ -20,3 +20,7 @@
 - A scheduled flight can be retrieved by its ID.
 - The response includes its route, departure and arrival times, and seat availability.
 - If the flight does not exist, the API returns `404 Not Found`.
+
+- ## Create Scheduled Flight
+
+**As an administrator, I want to create a scheduled flight, so that it becomes available for search and booking.**
