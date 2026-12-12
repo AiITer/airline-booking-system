@@ -20,6 +20,8 @@
 - A scheduled flight can be retrieved by its ID.
 - The response includes its route, departure and arrival times, and seat availability.
 - If the flight does not exist, the API returns `404 Not Found`.
+- Required flight information is validated before the flight is created.
+- A newly created flight starts with `availableSeats` equal to `totalSeats`.
 
 - ## Create Scheduled Flight
 
