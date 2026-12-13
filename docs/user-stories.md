@@ -10,6 +10,7 @@
 - Matching scheduled flights are returned.
 - Each result includes basic flight information and seat availability.
 - If no flights match the search criteria, an empty result list is returned.
+- Search results are returned in a consistent list format, even when only one flight matches.
 
 ## View Flight Details
 
