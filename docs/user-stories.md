@@ -28,3 +28,8 @@
 - ## Create Scheduled Flight
 
 **As an administrator, I want to create a scheduled flight, so that it becomes available for search and booking.**
+
+### Acceptance Criteria
+
+- A successfully created flight can be retrieved by its generated ID.
+
