@@ -11,6 +11,7 @@
 - Each result includes basic flight information and seat availability.
 - If no flights match the search criteria, an empty result list is returned.
 - Search results are returned in a consistent list format, even when only one flight matches.
+- The returned flight details include the current number of available seats.
 
 ## View Flight Details
 
