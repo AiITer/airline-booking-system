@@ -33,4 +33,5 @@
 ### Acceptance Criteria
 
 - A successfully created flight can be retrieved by its generated ID.
+- The creation response includes the generated flight ID.
 
