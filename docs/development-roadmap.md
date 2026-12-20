@@ -21,6 +21,7 @@
 
 - Define transaction boundaries for booking and payment workflows
 - Prevent seat overselling under concurrent requests
+- Ensure only one booking can successfully claim the last available seat
 - Explore optimistic and pessimistic locking
 - Handle concurrent seat reservation safely
 - Transaction isolation
