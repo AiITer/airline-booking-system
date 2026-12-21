@@ -3,43 +3,72 @@
 ## Phase 1 — Core Backend
 
 - Spring Boot project structure
-- Flight search
+- Scheduled flight creation and retrieval
+- Flight search by origin, destination, and departure date
+- MySQL persistence
+- Flyway database migrations
+- Request validation
+- API documentation with Swagger
+- Seat inventory
 - Seat availability
 - Booking creation
+- Temporary seat hold
 - Simulated payment
+- Booking confirmation
 - Cancellation and seat release
-- PostgreSQL persistence
 
 ## Phase 2 — Correctness and Concurrency
 
-- Database transactions
-- Concurrent seat reservation
-- Locking strategies
+- Define transaction boundaries for booking and payment workflows
+- Prevent seat overselling under concurrent requests
+- Explore optimistic and pessimistic locking
+- Handle concurrent seat reservation safely
 - Transaction isolation
-- Idempotency
-- Indexing and query performance
+- Idempotent booking and payment operations
+- Seat hold expiration and recovery
+- Payment failure and seat release
+- Database indexing and query performance
 
 ## Phase 3 — Performance and Asynchronous Processing
 
-- Redis caching
-- Message queue
-- Background processing
+- Redis caching where repeated reads justify it
+- Cache flight search and availability data where appropriate
+- Introduce background processing for non-blocking work
+- Message queue integration
 - Retry and failure handling
-- Load testing
+- Asynchronous booking or payment-related workflows where justified
+- Connection pool and database performance analysis
+- Load testing and bottleneck identification
 
-## Phase 4 — Distributed Evolution
+## Phase 4 — Distributed-System Evolution
 
-- Split services only where justified
+- Run multiple backend instances
+- Identify which state must remain shared
+- Split services only where real system pressure justifies it
 - Service-to-service communication
-- Saga and compensation
-- Multi-instance deployment
-- Fault recovery
+- Distributed consistency
+- Saga and compensation workflows
+- Failure recovery across service boundaries
+- Evaluate messaging patterns for cross-service coordination
 
 ## Phase 5 — Production Engineering
 
+- Authentication and authorization
 - Docker
-- Automated tests
-- Logging and metrics
+- Automated unit and integration tests
+- Structured logging
+- Metrics and monitoring
 - Prometheus and Grafana
+- Health checks
+- Configuration management
 - CI/CD
 - Lightweight cloud deployment
+- Production-oriented failure handling and observability
+
+## Development Principle
+
+Advanced infrastructure will be introduced only when a real application requirement motivates it.
+
+The project is intended to evolve from a modular monolith into a more complex backend system while preserving clear domain boundaries and reliable business behavior.
+
+The primary goal is not to accumulate technologies, but to understand why mechanisms such as transactions, locking, caching, messaging, and distributed coordination become necessary and how they solve concrete backend problems.
