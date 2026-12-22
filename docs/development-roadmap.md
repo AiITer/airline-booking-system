@@ -38,6 +38,7 @@
 - Message queue integration
 - Retry and failure handling
 - Asynchronous booking or payment-related workflows where justified
+- Publish booking events after successful booking confirmation
 - Connection pool and database performance analysis
 - Load testing and bottleneck identification
 
