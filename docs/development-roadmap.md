@@ -46,6 +46,7 @@
 
 - Run multiple backend instances
 - Identify which state must remain shared
+- Keep seat inventory and booking state consistent across multiple application instances
 - Split services only where real system pressure justifies it
 - Service-to-service communication
 - Distributed consistency
