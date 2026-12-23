@@ -26,6 +26,7 @@
 - Handle concurrent seat reservation safely
 - Transaction isolation
 - Idempotent booking and payment operations
+- Enforce valid booking state transitions and reject invalid transitions
 - Seat hold expiration and recovery
 - Payment failure and seat release
 - Database indexing and query performance
